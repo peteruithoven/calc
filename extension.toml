@@ -1,0 +1,10 @@
+id = "inline-calc"
+name = "Inline Calc"
+version = "0.1.0"
+schema_version = 1
+authors = ["Peter Uithoven"]
+description = "Evaluate math expressions in Markdown and Plain Text via code actions."
+
+[language_servers.calc-language-server]
+name = "Inline Calc Language Server"
+languages = ["Markdown", "Plain Text"]
